@@ -3,7 +3,7 @@ Our very first interview conducted video assignment
 # NALI 2026: Video Interview Project
 ### Exploring Human-AI Synergy in Pedagogy
 
-![Project Banner](assets/banner.png)
+![Project Banner](assets/photo-banner/INTRODUCTION.png)
 
 ---
 
